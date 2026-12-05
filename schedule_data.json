@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20 08:22",
+  "generated": "2026-12-06 08:21",
   "schedules": [
     {
       "date": "2026-02-01",
@@ -6781,7 +6781,7 @@
       "date": "2026-11-28",
       "weekday": "土",
       "common": null,
-      "yasui": null,
+      "yasui": "13-15 アパⅣガス閉栓\n15:00 GEHヘルプ",
       "holidays": [
         "荒川",
         "齊藤"
@@ -6807,7 +6807,7 @@
       "date": "2026-11-29",
       "weekday": "日",
       "common": null,
-      "yasui": null,
+      "yasui": "ガロンボトル\nスパ照明\nセ棟照明",
       "holidays": [
         "荒川",
         "齊藤",
@@ -6842,9 +6842,9 @@
           "text": "名古屋ビジネスセミナー　JAL4382 福岡8：55-小牧10：15/のぞみ35 名古屋14：49-博多18：09"
         }
       ],
-      "arakawa": null,
+      "arakawa": "14:00KDDI",
       "fujita": "休",
-      "saitou": null,
+      "saitou": "有",
       "yanari": "休",
       "shimamoto": null,
       "inoue": null
@@ -6852,7 +6852,7 @@
     {
       "date": "2026-12-01",
       "weekday": "火",
-      "common": null,
+      "common": "ビジネスセミナー",
       "yasui": null,
       "holidays": [],
       "executives": [
@@ -6865,7 +6865,7 @@
           "text": "[16:30〜] 大丸　村本社長"
         }
       ],
-      "arakawa": null,
+      "arakawa": "にしけい7-20開始",
       "fujita": null,
       "saitou": null,
       "yanari": null,
@@ -6881,15 +6881,10 @@
         "藤田",
         "屋成"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "御殿場AC　JAL300 福岡7：00-羽田8：30　こだま813 品川9：34-三島10：20/こだま834 三島17：24-品川18：10　ANA321 羽田19：40-富山20：40"
-        }
-      ],
-      "arakawa": "11:00退去立会",
+      "executives": [],
+      "arakawa": "9:30退去立会\nPM会相内線入替",
       "fujita": "休",
-      "saitou": null,
+      "saitou": "PM相撲部屋",
       "yanari": "休",
       "shimamoto": null,
       "inoue": null
@@ -6903,13 +6898,8 @@
         "齊藤",
         "井上"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "富山AC つるぎ29 富山14：39-小松15：15　ANA4649 小松16：10-福岡17：50"
-        }
-      ],
-      "arakawa": "13：30アンピール現調",
+      "executives": [],
+      "arakawa": "10:00ﾗｲﾌﾌﾟﾗｻﾞﾊﾟｰﾄﾅｰｽﾞ\n13：30アンピール現調",
       "fujita": null,
       "saitou": "休",
       "yanari": null,
@@ -6920,12 +6910,17 @@
       "date": "2026-12-04",
       "weekday": "金",
       "common": "アパⅣガス検針（鍵渡し）",
-      "yasui": null,
+      "yasui": "鍵渡し",
       "holidays": [
         "荒川"
       ],
-      "executives": [],
-      "arakawa": "休",
+      "executives": [
+        {
+          "role": "社長",
+          "text": "[13:00〜16:00] スパ"
+        }
+      ],
+      "arakawa": "休⇒出\n空閑園芸シクラメン受取\nアンペア変更の件相談",
       "fujita": null,
       "saitou": null,
       "yanari": null,
@@ -6936,18 +6931,13 @@
       "date": "2026-12-05",
       "weekday": "土",
       "common": null,
-      "yasui": null,
+      "yasui": "事務棟3Fトイレ交換",
       "holidays": [
         "荒川",
         "齊藤",
         "島本"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "徳島AC JAL3563 福岡9：50-徳島10：55/JAL3568 徳島17：00-福岡18：10"
-        }
-      ],
+      "executives": [],
       "arakawa": "休",
       "fujita": null,
       "saitou": "休",
@@ -6959,14 +6949,20 @@
       "date": "2026-12-06",
       "weekday": "日",
       "common": null,
-      "yasui": null,
+      "yasui": "ガロンボトル",
       "holidays": [
+        "荒川",
         "藤田",
         "屋成",
         "井上"
       ],
-      "executives": [],
-      "arakawa": null,
+      "executives": [
+        {
+          "role": "社長",
+          "text": "[16:00〜] 大丸　西園様"
+        }
+      ],
+      "arakawa": "出⇒休",
       "fujita": "休",
       "saitou": null,
       "yanari": "休",
@@ -6981,13 +6977,8 @@
       "holidays": [
         "屋成"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "松江AC　JAL3551 福岡7：15-出雲8：25/JAL284　出雲16：45ー羽田18：05　ときわ75 東京19：24-水戸20：53"
-        }
-      ],
-      "arakawa": null,
+      "executives": [],
+      "arakawa": "14：00オクゼン山内",
       "fujita": null,
       "saitou": null,
       "yanari": "休",
@@ -6997,18 +6988,13 @@
     {
       "date": "2026-12-08",
       "weekday": "火",
-      "common": null,
+      "common": "各所:害虫生息調査 7:30～",
       "yasui": null,
       "holidays": [
         "島本"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "水戸AC　ひたち12 水戸12：27-東京13：42　JAL323 羽田15：05-福岡17：05"
-        }
-      ],
-      "arakawa": null,
+      "executives": [],
+      "arakawa": "10:30オクゼン　ｳﾞｪﾙﾋﾞｭ",
       "fujita": null,
       "saitou": null,
       "yanari": null,
@@ -7018,18 +7004,13 @@
     {
       "date": "2026-12-09",
       "weekday": "水",
-      "common": null,
-      "yasui": null,
+      "common": "エレベーター点検\n 　9:00～10:30 美術館\n　10:30～12:00 迎賓館\n　15:00～19:00 ルコ",
+      "yasui": "EL点検",
       "holidays": [
         "荒川",
         "齊藤"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "大阪AC　のぞみ6  博多7：15-新大阪9：43/ANA425 伊丹14：25-福岡15：45"
-        }
-      ],
+      "executives": [],
       "arakawa": "休",
       "fujita": null,
       "saitou": "休",
@@ -7046,13 +7027,8 @@
         "藤田",
         "齊藤"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "横浜AC　JAL304　福岡8：20-羽田9：50/JAL 325羽田15：50-福岡17：55"
-        }
-      ],
-      "arakawa": "MJR決済",
+      "executives": [],
+      "arakawa": "MJR決済\n15：30にしなか司法書士",
       "fujita": "休",
       "saitou": "休",
       "yanari": null,
@@ -7062,7 +7038,7 @@
     {
       "date": "2026-12-11",
       "weekday": "金",
-      "common": null,
+      "common": "テルマアルお風呂立ち入り検査　9：30～",
       "yasui": "休",
       "holidays": [],
       "executives": [
@@ -7071,9 +7047,9 @@
           "text": "[10:00〜13:00] 外出"
         }
       ],
-      "arakawa": null,
+      "arakawa": "9：30～スパお風呂立ち入り\n検査の立ち合い\n10:00迎賓館大林組\nヴェルビュ手付着金",
       "fujita": null,
-      "saitou": null,
+      "saitou": "14：30はせがわ",
       "yanari": null,
       "shimamoto": null,
       "inoue": null
@@ -7107,12 +7083,7 @@
         "島本",
         "井上"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "仙台AC　JAL4529 福岡9：10-仙台11：00/JAL2212 仙台16：10-伊丹17：35"
-        }
-      ],
+      "executives": [],
       "arakawa": "休",
       "fujita": "休",
       "saitou": null,
@@ -7123,18 +7094,13 @@
     {
       "date": "2026-12-14",
       "weekday": "月",
-      "common": null,
-      "yasui": null,
+      "common": "テルマアル：ボイラー点検・煤煙測定　9：00～\nテルマアル：館内消毒作業 17:30～（仮）",
+      "yasui": "出水発注書",
       "holidays": [
         "齊藤",
         "井上"
       ],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "京都AC　のぞみ29 京都13：46-博多16：30"
-        }
-      ],
+      "executives": [],
       "arakawa": null,
       "fujita": null,
       "saitou": "休",
@@ -7145,11 +7111,11 @@
     {
       "date": "2026-12-15",
       "weekday": "火",
-      "common": null,
+      "common": "そば処五萬石：井水採水　9：00～",
       "yasui": null,
       "holidays": [],
       "executives": [],
-      "arakawa": null,
+      "arakawa": "巨山さんサンリヤンの件",
       "fujita": null,
       "saitou": null,
       "yanari": null,
@@ -7159,17 +7125,12 @@
     {
       "date": "2026-12-16",
       "weekday": "水",
-      "common": null,
-      "yasui": null,
+      "common": "そば処五萬石：消防設備点検 8：00～",
+      "yasui": "休",
       "holidays": [],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "宇都宮AC　JAL300 福岡7：00-羽田8：30　やまびこ55 東京9：40-宇都宮10：28/やまびこ212 宇都宮13：21-東京14：16　JAL325 羽田15：50-福岡17：55"
-        }
-      ],
+      "executives": [],
       "arakawa": null,
-      "fujita": null,
+      "fujita": "検針",
       "saitou": null,
       "yanari": null,
       "shimamoto": null,
@@ -7180,17 +7141,16 @@
       "weekday": "木",
       "common": null,
       "yasui": null,
-      "holidays": [],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "和歌山AC　のぞみ4 博多6：36-新大阪9：04 くろしお5 新大阪9：28-和歌山10：34 / くろしお20和歌山13：50-新大阪14：51 のぞみ33新大阪15：02-博多17：30"
-        }
+      "holidays": [
+        "荒川",
+        "藤田",
+        "屋成"
       ],
-      "arakawa": null,
-      "fujita": null,
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
       "saitou": null,
-      "yanari": null,
+      "yanari": "休",
       "shimamoto": null,
       "inoue": null
     },
@@ -7198,47 +7158,43 @@
       "date": "2026-12-18",
       "weekday": "金",
       "common": null,
-      "yasui": null,
-      "holidays": [],
+      "yasui": "アシュランクラブ準備",
+      "holidays": [
+        "藤田",
+        "島本"
+      ],
       "executives": [],
-      "arakawa": null,
-      "fujita": null,
+      "arakawa": "西日本シティ二日市11:00",
+      "fujita": "休",
       "saitou": null,
       "yanari": null,
-      "shimamoto": null,
+      "shimamoto": "休",
       "inoue": null
     },
     {
       "date": "2026-12-19",
       "weekday": "土",
       "common": null,
-      "yasui": null,
-      "holidays": [],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "関東支店AC　JAL300福岡7：00-羽田8：30/JAL325 羽田15：50-福岡17：55"
-        }
+      "yasui": "休",
+      "holidays": [
+        "齊藤",
+        "井上"
       ],
+      "executives": [],
       "arakawa": null,
       "fujita": null,
-      "saitou": null,
+      "saitou": "休",
       "yanari": null,
       "shimamoto": null,
-      "inoue": null
+      "inoue": "休"
     },
     {
       "date": "2026-12-20",
       "weekday": "日",
-      "common": null,
-      "yasui": null,
+      "common": "アシュランクラブ",
+      "yasui": "調光",
       "holidays": [],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "本社AC"
-        }
-      ],
+      "executives": [],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7249,19 +7205,17 @@
     {
       "date": "2026-12-21",
       "weekday": "月",
-      "common": null,
-      "yasui": null,
-      "holidays": [],
-      "executives": [
-        {
-          "role": "社長",
-          "text": "名古屋AC　JAL4382 福岡8：55-小牧10：15/のぞみ35 名古屋14：49-博多18：09"
-        }
+      "common": "エレベーター点検\n　14:30～16:30 アパルトⅣ",
+      "yasui": "アパⅣ鍵渡し",
+      "holidays": [
+        "荒川",
+        "屋成"
       ],
-      "arakawa": null,
+      "executives": [],
+      "arakawa": "休",
       "fujita": null,
       "saitou": null,
-      "yanari": null,
+      "yanari": "休",
       "shimamoto": null,
       "inoue": null
     },
@@ -7269,12 +7223,15 @@
       "date": "2026-12-22",
       "weekday": "火",
       "common": null,
-      "yasui": null,
-      "holidays": [],
+      "yasui": "休",
+      "holidays": [
+        "藤田",
+        "齊藤"
+      ],
       "executives": [],
       "arakawa": null,
-      "fujita": null,
-      "saitou": null,
+      "fujita": "休",
+      "saitou": "休",
       "yanari": null,
       "shimamoto": null,
       "inoue": null
@@ -7282,36 +7239,46 @@
     {
       "date": "2026-12-23",
       "weekday": "水",
-      "common": "そば処　空調清掃",
+      "common": "そば処五萬石：床定期清掃（ガラス清掃あり）9：00～\nそば処五萬石：空調定期清掃 12:00～\nエレベーター点検\n　8:30～ 10:30　テルマアル",
       "yasui": null,
-      "holidays": [],
+      "holidays": [
+        "島本"
+      ],
       "executives": [],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
       "yanari": null,
-      "shimamoto": null,
+      "shimamoto": "休",
       "inoue": null
     },
     {
       "date": "2026-12-24",
       "weekday": "木",
-      "common": null,
-      "yasui": null,
-      "holidays": [],
-      "executives": [],
-      "arakawa": null,
+      "common": "アパルトⅣ：消防設備点検　13：00～",
+      "yasui": "朝礼準備",
+      "holidays": [
+        "荒川",
+        "井上"
+      ],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "[11:00〜] みずほ銀行　今枝様"
+        }
+      ],
+      "arakawa": "休",
       "fujita": null,
       "saitou": null,
       "yanari": null,
       "shimamoto": null,
-      "inoue": null
+      "inoue": "休"
     },
     {
       "date": "2026-12-25",
       "weekday": "金",
-      "common": null,
-      "yasui": null,
+      "common": "龍國院：消防設備点検　9：00～",
+      "yasui": "撮影用iPhone\n15:00 清掃班MT",
       "holidays": [],
       "executives": [
         {
@@ -7330,28 +7297,35 @@
       "date": "2026-12-26",
       "weekday": "土",
       "common": null,
-      "yasui": null,
-      "holidays": [],
+      "yasui": "休",
+      "holidays": [
+        "屋成",
+        "井上"
+      ],
       "executives": [],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
-      "yanari": null,
+      "yanari": "休",
       "shimamoto": null,
-      "inoue": null
+      "inoue": "休"
     },
     {
       "date": "2026-12-27",
       "weekday": "日",
       "common": null,
       "yasui": null,
-      "holidays": [],
+      "holidays": [
+        "藤田",
+        "齊藤",
+        "島本"
+      ],
       "executives": [],
       "arakawa": null,
-      "fujita": null,
-      "saitou": null,
+      "fujita": "休",
+      "saitou": "休",
       "yanari": null,
-      "shimamoto": null,
+      "shimamoto": "休",
       "inoue": null
     },
     {
@@ -7372,6 +7346,128 @@
       "date": "2026-12-29",
       "weekday": "火",
       "common": null,
+      "yasui": "休",
+      "holidays": [
+        "屋成",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": "休",
+      "shimamoto": null,
+      "inoue": "休"
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "水",
+      "common": null,
+      "yasui": "休",
+      "holidays": [
+        "荒川",
+        "藤田",
+        "齊藤",
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": "休",
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "木",
+      "common": null,
+      "yasui": "休",
+      "holidays": [
+        "荒川",
+        "藤田",
+        "齊藤",
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": "休",
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "金",
+      "common": null,
+      "yasui": "休",
+      "holidays": [
+        "荒川",
+        "藤田",
+        "齊藤",
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": "休",
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "土",
+      "common": null,
+      "yasui": "休",
+      "holidays": [
+        "荒川",
+        "藤田",
+        "齊藤",
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": "休",
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "日",
+      "common": null,
+      "yasui": "休",
+      "holidays": [
+        "荒川",
+        "藤田",
+        "齊藤",
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": "休",
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "月",
+      "common": null,
       "yasui": null,
       "holidays": [],
       "executives": [],
@@ -7383,7 +7479,142 @@
       "inoue": null
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-05",
+      "weekday": "火",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "島本"
+      ],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": "休",
+      "inoue": null
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "水",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "荒川",
+        "藤田",
+        "屋成",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": null,
+      "yanari": "休",
+      "shimamoto": null,
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "木",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "金",
+      "common": null,
+      "yasui": "休",
+      "holidays": [
+        "齊藤"
+      ],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": "休",
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "土",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "荒川",
+        "齊藤",
+        "島本"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": null,
+      "saitou": "休",
+      "yanari": null,
+      "shimamoto": "休",
+      "inoue": null
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "日",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "荒川",
+        "藤田",
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": null,
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "月",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "屋成",
+        "島本",
+        "井上"
+      ],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": "休",
+      "shimamoto": "休",
+      "inoue": "休"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "火",
+      "common": null,
+      "yasui": "休",
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-13",
       "weekday": "水",
       "common": null,
       "yasui": null,
@@ -7397,8 +7628,126 @@
       "inoue": null
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-14",
       "weekday": "木",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "荒川",
+        "藤田",
+        "齊藤"
+      ],
+      "executives": [],
+      "arakawa": "休",
+      "fujita": "休",
+      "saitou": "休",
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "金",
+      "common": null,
+      "yasui": null,
+      "holidays": [
+        "齊藤"
+      ],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": "休",
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "土",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-17",
+      "weekday": "日",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "月",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "火",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "水",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "木",
+      "common": null,
+      "yasui": null,
+      "holidays": [],
+      "executives": [],
+      "arakawa": null,
+      "fujita": null,
+      "saitou": null,
+      "yanari": null,
+      "shimamoto": null,
+      "inoue": null
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "金",
       "common": null,
       "yasui": null,
       "holidays": [],
