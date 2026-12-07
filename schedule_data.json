@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 08:21",
+  "generated": "2026-12-07 21:46",
   "schedules": [
     {
       "date": "2026-02-01",
@@ -109,6 +109,10 @@
       "yasui": "調光",
       "holidays": [],
       "executives": [
+        {
+          "role": "社長",
+          "text": "[10:00〜] 龍國院法要・豆まき"
+        },
         {
           "role": "副社長",
           "text": "[11:00〜] 西村織物　西村社長"
@@ -1308,6 +1312,10 @@
       ],
       "executives": [
         {
+          "role": "社長",
+          "text": "[09:00〜] 入社式"
+        },
+        {
           "role": "副社長",
           "text": "[09:20〜15:30] 外出"
         }
@@ -1465,6 +1473,10 @@
       "executives": [
         {
           "role": "社長",
+          "text": "大阪　JAL 2050 福岡7：50-伊丹8：50ANA420 福岡7：10-伊丹8：15/のぞみ31 新大阪14：41-博多17：09 のぞみ35 新大阪15：41-博多18：09"
+        },
+        {
+          "role": "社長",
           "text": "[14:00〜] みずほ証券　笠原様、他1名"
         }
       ],
@@ -1481,7 +1493,12 @@
       "common": null,
       "yasui": "休",
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "東京　JAL304 福岡8：15-羽田9：50/JAL323 羽田15：25-福岡17：20"
+        }
+      ],
       "arakawa": "10：30平山土地家屋調査士11:00エネクラウド\n15:00オクゼン松本",
       "fujita": null,
       "saitou": null,
@@ -1540,7 +1557,12 @@
         "島本",
         "井上"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "京都ｱｼｭﾗﾝｸﾗﾌﾞ　ANA420 福岡7：10-伊丹8：15/のぞみ29 京都13：46-博多16：30"
+        }
+      ],
       "arakawa": "休",
       "fujita": null,
       "saitou": "休",
@@ -1659,7 +1681,12 @@
         "齊藤",
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "JAL103 羽田7：30-伊丹8：35　のぞみ33 新大阪15：02-博多17：30"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": "休",
@@ -1676,7 +1703,12 @@
         "屋成",
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "関東ｽﾃｯﾌﾟｱｯﾌﾟ　JAL300 福岡7：00-羽田8：40"
+        }
+      ],
       "arakawa": "9:54大野城着\n アパルトⅣ-106入寮",
       "fujita": null,
       "saitou": null,
@@ -1951,7 +1983,12 @@
       "holidays": [
         "荒川"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "名古屋　JAL4382 福岡9：10-名古屋小牧10：30/のぞみ33 名古屋14：10-博多17：30"
+        }
+      ],
       "arakawa": "休→出\n13：00山元引っ越し\n福岡粧材荷物異動",
       "fujita": null,
       "saitou": null,
@@ -2334,8 +2371,20 @@
       "holidays": [],
       "executives": [
         {
+          "role": "社長",
+          "text": "[PM〜] 外出"
+        },
+        {
           "role": "副社長",
           "text": "大阪ｱｼｭﾗﾝｸﾗﾌﾞ  ANA420 福岡7：10-伊丹8：15/JAL2057　伊丹13：10-福岡14：25"
+        },
+        {
+          "role": "社長",
+          "text": "[15:30〜] 面接1名"
+        },
+        {
+          "role": "社長",
+          "text": "[16:00〜] 大丸　西園様"
         }
       ],
       "arakawa": "ｺｰﾕｰﾚﾝﾃｨｱ返答\n15：30ルコ大林組",
@@ -2392,6 +2441,10 @@
       "yasui": null,
       "holidays": [],
       "executives": [
+        {
+          "role": "社長",
+          "text": "[PM〜] 外出"
+        },
         {
           "role": "副社長",
           "text": "横浜ｱｼｭﾗﾝｸﾗﾌﾞ　 JAL304 福岡8：15-羽田9：50/JAL323 羽田15：25-福岡17：20"
@@ -2506,7 +2559,12 @@
       "common": "グリストラップ：五萬石・食堂・ルコ①②③・サンセール",
       "yasui": "休",
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "京都ｱｼｭﾗﾝｸﾗﾌﾞ　ANA420 福岡7：10-伊丹8：15/のぞみ29 京都13：46-博多16：30"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -2831,6 +2889,10 @@
       "yasui": "アシュランクラブ準備\n10：00にしけい\nシステム変更打合せ",
       "holidays": [],
       "executives": [
+        {
+          "role": "社長",
+          "text": "本社健康診断"
+        },
         {
           "role": "社長",
           "text": "[09:30〜13:00] 外出"
@@ -3161,7 +3223,12 @@
       "holidays": [
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "仙台ビジネスセミナー　　JAL4529 福岡8：55-仙台10：45/JAL4530 仙台17：45-福岡19：50"
+        }
+      ],
       "arakawa": "11:00大熊建設",
       "fujita": null,
       "saitou": null,
@@ -6126,7 +6193,12 @@
         "齊藤",
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "関東支店AC　JAL300福岡7：00-羽田8：35/JAL323 羽田15：05-福岡17：00"
+        }
+      ],
       "arakawa": "10:00 迎賓館 大林組須川\n11:00エネクラウド",
       "fujita": "10:00～12：00の間アパルトIV　203　ガス設備の点検",
       "saitou": "休",
@@ -6143,7 +6215,12 @@
         "藤田",
         "齊藤"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "広島AC のぞみ10 博多8：00-広島9：06 / のぞみ11 広島11：28-博多12：30orのぞみ17 広島12：28-博多13：30"
+        }
+      ],
       "arakawa": "ファーネスト1405鍵返却\n14:30～16：00ｳﾞｪﾙﾋﾞｭ立会",
       "fujita": "休",
       "saitou": "休",
@@ -6881,7 +6958,12 @@
         "藤田",
         "屋成"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "御殿場AC　JAL300 福岡7：00-羽田8：30　こだま813 品川9：34-三島10：20/こだま834 三島17：24-品川18：10　ANA321 羽田19：40-富山20：40"
+        }
+      ],
       "arakawa": "9:30退去立会\nPM会相内線入替",
       "fujita": "休",
       "saitou": "PM相撲部屋",
@@ -6898,7 +6980,12 @@
         "齊藤",
         "井上"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "富山AC つるぎ29 富山14：39-小松15：15　つるぎ25 富山13：40-小松14：16　つるぎ23 富山12：41-小松13：16　敦賀13：16　ｻﾝﾀﾞｰﾊﾞｰﾄﾞ24　敦賀14：14-京都15：09　のぞみ35　京都15：25-博多18：09　ANA4649 小松16：10-福岡17：50"
+        }
+      ],
       "arakawa": "10:00ﾗｲﾌﾌﾟﾗｻﾞﾊﾟｰﾄﾅｰｽﾞ\n13：30アンピール現調",
       "fujita": null,
       "saitou": "休",
@@ -6918,6 +7005,10 @@
         {
           "role": "社長",
           "text": "[13:00〜16:00] スパ"
+        },
+        {
+          "role": "社長",
+          "text": "[16:00〜] サンセール西原さん"
         }
       ],
       "arakawa": "休⇒出\n空閑園芸シクラメン受取\nアンペア変更の件相談",
@@ -6937,7 +7028,12 @@
         "齊藤",
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "徳島AC JAL3563 福岡9：50-徳島10：55/JAL3568 徳島17：00-福岡18：10"
+        }
+      ],
       "arakawa": "休",
       "fujita": null,
       "saitou": "休",
@@ -6977,7 +7073,12 @@
       "holidays": [
         "屋成"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "松江AC　JAL3551 福岡7：15-出雲8：25/JAL284　出雲16：45ー羽田18：05　ときわ75 東京19：24-水戸20：53"
+        }
+      ],
       "arakawa": "14：00オクゼン山内",
       "fujita": null,
       "saitou": null,
@@ -6993,7 +7094,12 @@
       "holidays": [
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "水戸AC　ひたち12 水戸12：27-東京13：42　JAL323 羽田15：05-福岡17：05"
+        }
+      ],
       "arakawa": "10:30オクゼン　ｳﾞｪﾙﾋﾞｭ",
       "fujita": null,
       "saitou": null,
@@ -7010,7 +7116,12 @@
         "荒川",
         "齊藤"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "大阪AC　のぞみ6  博多7：15-新大阪9：43/ANA425 伊丹14：25-福岡15：45"
+        }
+      ],
       "arakawa": "休",
       "fujita": null,
       "saitou": "休",
@@ -7027,7 +7138,12 @@
         "藤田",
         "齊藤"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "横浜AC　JAL304　福岡8：20-羽田9：50/JAL 325羽田15：50-福岡17：55"
+        }
+      ],
       "arakawa": "MJR決済\n15：30にしなか司法書士",
       "fujita": "休",
       "saitou": "休",
@@ -7083,7 +7199,12 @@
         "島本",
         "井上"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "仙台AC　JAL4529 福岡9：10-仙台11：00/JAL2212 仙台16：10-伊丹17：35"
+        }
+      ],
       "arakawa": "休",
       "fujita": "休",
       "saitou": null,
@@ -7100,7 +7221,12 @@
         "齊藤",
         "井上"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "京都AC　のぞみ29 京都13：46-博多16：30　　のぞみ　京都　　-名古屋　（未定）"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": "休",
@@ -7114,7 +7240,12 @@
       "common": "そば処五萬石：井水採水　9：00～",
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "JAL4383　名古屋小牧8：00-福岡9：35"
+        }
+      ],
       "arakawa": "巨山さんサンリヤンの件",
       "fujita": null,
       "saitou": null,
@@ -7128,7 +7259,12 @@
       "common": "そば処五萬石：消防設備点検 8：00～",
       "yasui": "休",
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "宇都宮AC　JAL300 福岡7：00-羽田8：30　やまびこ55 東京9：40-宇都宮10：28/やまびこ212 宇都宮13：21-東京14：16　JAL325 羽田15：50-福岡17：55"
+        }
+      ],
       "arakawa": null,
       "fujita": "検針",
       "saitou": null,
@@ -7146,7 +7282,12 @@
         "藤田",
         "屋成"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "和歌山AC　のぞみ4 博多6：36-新大阪9：04 くろしお5 新大阪9：28-和歌山10：34 / くろしお20和歌山13：50-新大阪14：51 のぞみ33新大阪15：02-博多17：30"
+        }
+      ],
       "arakawa": "休",
       "fujita": "休",
       "saitou": null,
@@ -7180,7 +7321,12 @@
         "齊藤",
         "井上"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "関東支店AC　JAL300福岡7：00-羽田8：30/JAL325 羽田15：50-福岡17：55"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": "休",
@@ -7194,7 +7340,12 @@
       "common": "アシュランクラブ",
       "yasui": "調光",
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "本社AC"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7211,7 +7362,12 @@
         "荒川",
         "屋成"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "名古屋AC　JAL4382 福岡8：55-小牧10：15/のぞみ35 名古屋14：49-博多18：09"
+        }
+      ],
       "arakawa": "休",
       "fujita": null,
       "saitou": null,
@@ -7470,7 +7626,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "年頭式"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7486,7 +7647,12 @@
       "holidays": [
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "関東支店AC　JAL300福岡7：00-羽田8：30/JAL323 羽田15：05-福岡17：05"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7505,7 +7671,12 @@
         "屋成",
         "井上"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "広島AC　のぞみ10 博多8：00-広島9：06/のぞみ17 広島12：28-博多13：30"
+        }
+      ],
       "arakawa": "休",
       "fujita": "休",
       "saitou": null,
@@ -7519,7 +7690,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "本社AC"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7553,7 +7729,12 @@
         "齊藤",
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "宇都宮AC　JAL300福岡7：00-羽田8：30　やまびこ55 東京9：40-宇都宮10：28/やまびこ212 宇都宮13：21-東京14：16　JAL325 羽田15：50-福岡17：55"
+        }
+      ],
       "arakawa": "休",
       "fujita": null,
       "saitou": "休",
@@ -7619,7 +7800,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "DM勉強会"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7667,7 +7853,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "名古屋AC　JAL4382 福岡8：55-小牧10：15/のぞみ31 名古屋13：49-博多17：09"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7681,7 +7872,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "京都AC　のぞみ4 博多6：36-京都9：29　/のぞみ25 京都12：46-博多15：30"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7695,7 +7891,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "横浜AC　JAL304 福岡8：20-羽田9：50/JAL323 羽田15：05-福岡17：05"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7709,7 +7910,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "仙台AC　JAL4529 福岡9：10-仙台11：00/ANA3114 仙台14：45-福岡17：00"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7737,7 +7943,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "御殿場AC　JAL300 福岡7：00-羽田8：30　こだま713 品川9：34-三島10：20/こだま820 三島13：54-品川14：40 JAL325羽田15：50-福岡17：55"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
@@ -7751,7 +7962,12 @@
       "common": null,
       "yasui": null,
       "holidays": [],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "徳島AC JAL3563 福岡9：50-徳島10：55/JAL3568 徳島17：00-福岡18：10"
+        }
+      ],
       "arakawa": null,
       "fujita": null,
       "saitou": null,
