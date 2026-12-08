@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 21:48",
+  "generated": "2026-12-09 08:42",
   "schedules": [
     {
       "date": "2026-02-01",
@@ -7089,8 +7089,8 @@
     {
       "date": "2026-12-08",
       "weekday": "火",
-      "common": "各所:害虫生息調査 7:30～",
-      "yasui": null,
+      "common": "各所:害虫生息調査 7:30～\n西門門扉補修10:00",
+      "yasui": "15:00ルコ食洗器",
       "holidays": [
         "島本"
       ],
@@ -7144,7 +7144,7 @@
           "text": "横浜AC　JAL304　福岡8：20-羽田9：50/JAL 325羽田15：50-福岡17：55"
         }
       ],
-      "arakawa": "MJR決済\n15：30にしなか司法書士",
+      "arakawa": "MJR決済\n9:00相撲部屋清掃ダスキン\n15：30にしなか司法書士",
       "fujita": "休",
       "saitou": "休",
       "yanari": null,
@@ -7267,7 +7267,7 @@
       ],
       "arakawa": null,
       "fujita": "検針",
-      "saitou": null,
+      "saitou": "10:00相撲部屋",
       "yanari": null,
       "shimamoto": null,
       "inoue": null
@@ -7304,7 +7304,12 @@
         "藤田",
         "島本"
       ],
-      "executives": [],
+      "executives": [
+        {
+          "role": "社長",
+          "text": "[10:00〜] 河本先生"
+        }
+      ],
       "arakawa": "西日本シティ二日市11:00",
       "fujita": "休",
       "saitou": null,
